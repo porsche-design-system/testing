@@ -4,9 +4,9 @@
 :HL["https://cdn.ui.porsche.com/porsche-design-system/components/porsche-design-system.v4.11.0.88fe67084f856df88dfe.js","script",{"crossOrigin":""}]
 :HL["/testing/ui-testing/product-trench-coat.webp","image"]
 6:[["children",{"s":"__PAGE__","h":160}]]
-5:[["children",{"s":{"n":"productSlug","t":"d","k":"porsche-design-trench-coat","s":[]},"h":65632,"c":"$Q6"}]]
-4:[["children",{"s":"products","h":131168,"c":"$Q5"}]]
-3:[["children",{"s":"(default)","h":131136,"c":"$Q4"}]]
-2:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":196656,"c":"$Q3"}]]
-1:[["children",{"s":"inaccessible","h":131184,"c":"$Q2"}]]
-0:{"b":"62fn48z7m4xcKa9vCZss7","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+5:[["children",{"s":{"n":"productSlug","t":"d","k":"porsche-design-trench-coat","s":[]},"h":131168,"c":"$Q6"}]]
+4:[["children",{"s":"products","h":262240,"c":"$Q5"}]]
+3:[["children",{"s":"(default)","h":262208,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":393264,"c":"$Q3"}]]
+1:[["children",{"s":"inaccessible","h":262256,"c":"$Q2"}]]
+0:{"b":"uJL8T9MqoegTxkcPER6e_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
