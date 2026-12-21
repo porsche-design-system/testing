@@ -1,0 +1,36 @@
+# https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+
+version: 2
+updates:
+  # Maintain dependencies for GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Supply-chain cooldown: ignore releases younger than 2 days
+    cooldown:
+      default-days: 2
+    groups:
+      github-actions-updates:
+        patterns:
+          - "*"
+
+  # Maintain dependencies for npm (covers root and workspaces declared in package.json)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Supply-chain cooldown: ignore releases younger than 2 days, matching `min-release-age` in .npmrc
+    cooldown:
+      default-days: 2
+    ignore:
+      # Pinned to match the Playwright Docker image in .github/workflows/contribution.yml; upgrade together
+      - dependency-name: "@playwright/test"
+    groups:
+      npm-updates:
+        patterns:
+          - "*"
+      npm-security-updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
